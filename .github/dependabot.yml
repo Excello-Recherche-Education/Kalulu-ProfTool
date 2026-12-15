@@ -14,3 +14,10 @@ updates:
     # alone would leave the copies behind the pin.
     allow:
       - dependency-name: "project/fonts"
+    # GitHub holds a new commit back 3 days by default before proposing it.
+    # Submodule pins should follow their branch at the next daily run, so the
+    # submodule is excluded from the cooldown (1 day is the floor if not).
+    cooldown:
+      default-days: 1
+      exclude:
+        - "project/fonts"
