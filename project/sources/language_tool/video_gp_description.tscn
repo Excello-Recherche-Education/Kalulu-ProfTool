@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dbl3r8426473v" path="res://sources/language_tool/plus_button.tscn" id="2_liexj"]
 [ext_resource type="Texture2D" uid="uid://5fffpm7hc12k" path="res://sources/language_tool/icons/upload.png" id="3_f6nbg"]
 [ext_resource type="Texture2D" uid="uid://b8tctfnsj3prx" path="res://sources/language_tool/icons/minus_button.png" id="4_vccxx"]
+[ext_resource type="Script" uid="uid://bmfal40esd4t7" path="res://sources/language_tool/fitted_menu_button.gd" id="fit_menu"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tny0s"]
 bg_color = Color(0, 0, 0, 1)
@@ -26,6 +27,8 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 64
 text = "GP"
 alignment = 0
+script = ExtResource("fit_menu")
+minimum_font_size = 30
 
 [node name="VideoContainer" type="MarginContainer" parent="." unique_id=657189715]
 custom_minimum_size = Vector2(1166, 0)

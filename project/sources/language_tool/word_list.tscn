@@ -45,6 +45,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 90
 text = "Lesson"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 90
+custom_minimum_size = Vector2(0, 114)
 
 [node name="Word" type="Label" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=34187819]
 unique_name_in_owner = true
@@ -54,6 +58,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 90
 text = "Word"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 90
+custom_minimum_size = Vector2(0, 114)
 
 [node name="Graphemes" type="Label" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=444964295]
 unique_name_in_owner = true
@@ -63,6 +71,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 90
 text = "GPs"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 90
+custom_minimum_size = Vector2(0, 114)
 
 [node name="Reading" type="Label" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=1043279353]
 layout_mode = 2
@@ -71,6 +83,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 90
 text = "Reading"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 90
+custom_minimum_size = Vector2(0, 114)
 
 [node name="Edit" type="Label" parent="VBoxContainer/MarginContainer/HBoxContainer" unique_id=334064031]
 layout_mode = 2
@@ -80,6 +96,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 90
 text = "Edit"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 90
+custom_minimum_size = Vector2(0, 114)
 
 [node name="ColorRect" type="ColorRect" parent="VBoxContainer" unique_id=1349300503]
 custom_minimum_size = Vector2(2.08165e-12, 18)
@@ -101,6 +121,10 @@ size_flags_vertical = 3
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
+resize_font_to_fit = true
+minimum_font_size = 30
+maximum_font_size = 60
+custom_minimum_size = Vector2(0, 76)
 
 [node name="NewGPLayer" type="CanvasLayer" parent="." unique_id=36147464]
 visible = false

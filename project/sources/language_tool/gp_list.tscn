@@ -44,6 +44,10 @@ theme_override_font_sizes/font_size = 100
 text = "Grapheme
 "
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 40
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 255)
 
 [node name="Phoneme" type="Label" parent="VBoxContainer/MarginContainer2/HBoxContainer" unique_id=622894466]
 unique_name_in_owner = true
@@ -53,6 +57,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 100
 text = "Phoneme"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 40
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="Type" type="Label" parent="VBoxContainer/MarginContainer2/HBoxContainer" unique_id=329942470]
 unique_name_in_owner = true
@@ -62,6 +70,10 @@ mouse_filter = 1
 theme_override_font_sizes/font_size = 100
 text = "Type"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 40
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="ColorRect" type="ColorRect" parent="VBoxContainer" unique_id=178930847]
 custom_minimum_size = Vector2(2.08165e-12, 18)
@@ -84,6 +96,10 @@ theme_override_constants/separation = 0
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
+resize_font_to_fit = true
+minimum_font_size = 30
+maximum_font_size = 60
+custom_minimum_size = Vector2(0, 76)
 
 [connection signal="add_pressed" from="VBoxContainer/ListTitle" to="." method="_on_list_title_add_pressed"]
 [connection signal="back_pressed" from="VBoxContainer/ListTitle" to="." method="_on_list_title_back_pressed"]

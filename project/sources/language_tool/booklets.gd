@@ -102,6 +102,7 @@ func _build_layout() -> void:
 	_status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_status.add_theme_font_size_override("font_size", TEXT_SIZE)
+	_fit(_status, 20)
 	top.add_child(_status)
 	top.add_child(_button("Build booklets…", _on_build_pressed))
 	top.add_child(_button("Save", _on_save_pressed))
@@ -197,6 +198,18 @@ func _label(text: String, size: int = TEXT_SIZE, wrapped: bool = true) -> Label:
 	return label
 
 
+## Fits the label's text to its box (Godot 4.8's resize_font_to_fit), from its
+## font size down to `minimum`. The fitted label's own minimum height collapses,
+## so it keeps one line at its font size.
+func _fit(label: Label, minimum: int) -> void:
+	var size: int = label.get_theme_font_size(&"font_size")
+	label.resize_font_to_fit = true
+	label.maximum_font_size = size
+	label.minimum_font_size = mini(minimum, size)
+	label.custom_minimum_size.y = maxf(label.custom_minimum_size.y,
+			label.get_theme_font(&"font").get_height(size))
+
+
 func _warning_label(text: String) -> Label:
 	var label: Label = _label(text)
 	label.add_theme_color_override("font_color", WARNING_COLOR)
@@ -204,9 +217,10 @@ func _warning_label(text: String) -> Label:
 
 
 # An OptionButton sized by its row, not by its longest item, which would widen
-# the whole editor past the screen.
+# the whole editor past the screen. Its choice shrinks to fit the button rather
+# than being cut off (FittedOptionButton, Godot 4.8's resize_font_to_fit).
 func _option_button() -> OptionButton:
-	var option: OptionButton = OptionButton.new()
+	var option: OptionButton = FittedOptionButton.new()
 	option.fit_to_longest_item = false
 	option.clip_text = true
 	option.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -980,7 +994,9 @@ func _show_images() -> void:
 		row.add_child(image_name)
 		var file: Label = _label("%s/%s" % [BookletData.IMAGES_FOLDER, image.file], TEXT_SIZE, false)
 		file.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		# The path shrinks to the room the row leaves it; clipped only past the floor.
 		file.clip_text = true
+		_fit(file, 20)
 		row.add_child(file)
 		var remove: Button = _button("Remove", func() -> void:
 			data.remove_image(image)

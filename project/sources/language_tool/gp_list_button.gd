@@ -1,5 +1,5 @@
 class_name GPListButton
-extends OptionButton
+extends FittedOptionButton
 
 signal gp_selected(id: int)
 signal new_selected()

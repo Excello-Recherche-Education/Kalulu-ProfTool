@@ -21,3 +21,7 @@ theme_override_font_sizes/font_size = 72
 text = "Title Screen"
 horizontal_alignment = 1
 vertical_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 72
+custom_minimum_size = Vector2(0, 91)

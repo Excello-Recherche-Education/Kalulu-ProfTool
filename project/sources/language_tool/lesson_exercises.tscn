@@ -39,6 +39,10 @@ size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 100
 text = "Number"
 vertical_alignment = 2
+resize_font_to_fit = true
+minimum_font_size = 24
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="Label2" type="Label" parent="VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=830982454]
 layout_mode = 2
@@ -46,6 +50,10 @@ size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 100
 text = "GPs"
 vertical_alignment = 2
+resize_font_to_fit = true
+minimum_font_size = 24
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1972743277]
 layout_mode = 2
@@ -57,6 +65,10 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 42
 text = "Exercice 1"
 vertical_alignment = 2
+resize_font_to_fit = true
+minimum_font_size = 24
+maximum_font_size = 42
+custom_minimum_size = Vector2(196, 54)
 
 [node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1490592540]
 layout_mode = 2
@@ -69,6 +81,10 @@ theme_override_font_sizes/font_size = 42
 text = "Exercice 2
 "
 vertical_alignment = 2
+resize_font_to_fit = true
+minimum_font_size = 24
+maximum_font_size = 42
+custom_minimum_size = Vector2(196, 111)
 
 [node name="MarginContainer3" type="MarginContainer" parent="VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1648618189]
 layout_mode = 2
@@ -80,6 +96,10 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 42
 text = "Exercice 3"
 vertical_alignment = 2
+resize_font_to_fit = true
+minimum_font_size = 24
+maximum_font_size = 42
+custom_minimum_size = Vector2(196, 54)
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=302080191]
 layout_mode = 2
