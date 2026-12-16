@@ -14,7 +14,7 @@ config/name="Prof_Tool"
 config/description="Kalulu's language-pack editor: grapheme-phoneme pairs, words, syllables, sentences, lessons, tracings and recordings for each language edition."
 config/version="1.5.21"
 run/main_scene="res://sources/language_tool/prof_tool_menu.tscn"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0.141176, 0.141176, 0.141176, 1)
 config/icon="res://assets/prof_tool_icon.png"
 
