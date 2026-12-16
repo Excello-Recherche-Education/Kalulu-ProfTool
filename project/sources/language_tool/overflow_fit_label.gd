@@ -21,6 +21,9 @@ var _pending: bool = false
 
 
 func _ready() -> void:
+	# Clipped, so its minimum width never follows its text: an unclipped label
+	# widens its container instead, and then nothing ever overflows.
+	clip_text = true
 	_design_size = get_theme_font_size(&"font_size")
 	_own_wrap = autowrap_mode
 	maximum_font_size = _design_size
