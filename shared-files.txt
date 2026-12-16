@@ -21,6 +21,12 @@ sources/utils/minigame_types.gd
 sources/utils/safe_file_path.gd
 sources/utils/math/bezier.gd
 
+# Text that fits its box (Godot 4.8's resize_font_to_fit): a Label drawn over a
+# button so the button keeps its size. Engine classes only, no game code.
+sources/ui/fitted_button_text.gd
+sources/ui/fitted_button.gd
+sources/ui/fitted_option_button.gd
+
 # The empty pack a new language starts from.
 model_database.db
 
