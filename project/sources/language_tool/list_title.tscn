@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dbl3r8426473v" path="res://sources/language_tool/plus_button.tscn" id="1_ej3gu"]
 [ext_resource type="Texture2D" uid="uid://5n02dxd66fw4" path="res://sources/language_tool/icons/save_button.png" id="2_dorlw"]
 [ext_resource type="Texture2D" uid="uid://cw15lg6j37pvj" path="res://sources/language_tool/icons/back_button.png" id="3_e0h3c"]
+[ext_resource type="Script" uid="uid://butr2cginorsi" path="res://sources/ui/fitted_button.gd" id="fit_button"]
 
 [node name="ListTitle" type="MarginContainer" unique_id=2142752404]
 offset_right = 2552.0
@@ -40,8 +41,11 @@ theme_override_constants/margin_right = 50
 
 [node name="Button" type="Button" parent="HBoxContainer/HBoxContainer/MarginContainer" unique_id=1651085369]
 layout_mode = 2
-theme_override_font_sizes/font_size = 50
-text = " Import CSV file "
+theme_override_font_sizes/font_size = 60
+text = " Import CSV file"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(385, 220)
+minimum_font_size = 24
 
 [node name="LineEdit" type="LineEdit" parent="HBoxContainer/HBoxContainer" unique_id=944281550]
 custom_minimum_size = Vector2(600, 2.08165e-12)

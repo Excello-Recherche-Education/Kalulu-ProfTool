@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cp832jmwru06w"]
 
 [ext_resource type="Script" uid="uid://c47yey6m0t3ir" path="res://sources/language_tool/prof_tool_menu.gd" id="1_ibtf2"]
+[ext_resource type="Script" uid="uid://butr2cginorsi" path="res://sources/ui/fitted_button.gd" id="fit_button"]
+[ext_resource type="Script" uid="uid://dtklyhywsl8e7" path="res://sources/ui/fitted_option_button.gd" id="fit_option"]
 
 [sub_resource type="FontVariation" id="FontVariation_vmcjv"]
 
@@ -48,26 +50,41 @@ metadata/_tab_index = 0
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "GP List"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="WordListButton" type="Button" parent="CenterContainer/TabContainer/Language" unique_id=1378602137]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Word List"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="SyllableListButton" type="Button" parent="CenterContainer/TabContainer/Language" unique_id=2129528522]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Syllable List"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="SentenceListButton" type="Button" parent="CenterContainer/TabContainer/Language" unique_id=983765545]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Sentence List"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="LessonListButton" type="Button" parent="CenterContainer/TabContainer/Language" unique_id=59942026]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Lesson List"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="LookAndLearnData" type="VBoxContainer" parent="CenterContainer/TabContainer" unique_id=1996734598]
 visible = false
@@ -78,19 +95,26 @@ metadata/_tab_index = 1
 [node name="TracingBuilderButton" type="Button" parent="CenterContainer/TabContainer/LookAndLearnData" unique_id=382897123]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
-text = "Tracing Builder
-"
+text = "Tracing Builder"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="DataLoaderButton" type="Button" parent="CenterContainer/TabContainer/LookAndLearnData" unique_id=346366737]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "GP Image/Sound Loader"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="DataLoaderButton2" type="Button" parent="CenterContainer/TabContainer/LookAndLearnData" unique_id=1876207497]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
-text = "GP Video Loader
-"
+text = "GP Video Loader"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="GameData" type="VBoxContainer" parent="CenterContainer/TabContainer" unique_id=727670303]
 visible = false
@@ -101,25 +125,34 @@ metadata/_tab_index = 2
 [node name="GameSoundsButton" type="Button" parent="CenterContainer/TabContainer/GameData" unique_id=1505903973]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
-text = "GP/syllable/word sounds
-"
+text = "GP/syllable/word sounds"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="PseudowordsButton" type="Button" parent="CenterContainer/TabContainer/GameData" unique_id=1007215314]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
-text = "Pseudowords
-"
+text = "Pseudowords"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="ExercisesButton" type="Button" parent="CenterContainer/TabContainer/GameData" unique_id=549365738]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Lesson Exercises"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="SpeechesButton" type="Button" parent="CenterContainer/TabContainer/GameData" unique_id=367625584]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
-text = "Kalulu Speeches
-"
+text = "Kalulu Speeches"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="Booklets" type="VBoxContainer" parent="CenterContainer/TabContainer" unique_id=1407734216]
 visible = false
@@ -131,6 +164,9 @@ metadata/_tab_index = 3
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "Booklet Chapters"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(1157, 140)
+minimum_font_size = 40
 
 [node name="Label" type="Label" parent="." unique_id=500881106]
 layout_mode = 1
@@ -144,6 +180,10 @@ offset_bottom = 165.0
 grow_horizontal = 2
 theme_override_font_sizes/font_size = 120
 text = "Kalulu Language Tool"
+resize_font_to_fit = true
+minimum_font_size = 60
+maximum_font_size = 120
+custom_minimum_size = Vector2(1203, 158)
 
 [node name="VersionLabel" type="Label" parent="." unique_id=1730254619]
 unique_name_in_owner = true
@@ -158,6 +198,10 @@ offset_bottom = 225.0
 grow_horizontal = 2
 theme_override_font_sizes/font_size = 40
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 20
+maximum_font_size = 40
+custom_minimum_size = Vector2(600, 60)
 
 [node name="ExportButton" type="Button" parent="." unique_id=453963793]
 layout_mode = 0
@@ -166,8 +210,10 @@ offset_top = 1502.0
 offset_right = 692.0
 offset_bottom = 1647.0
 theme_override_font_sizes/font_size = 100
-text = "Save
-"
+text = "Save"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(660, 145)
+minimum_font_size = 40
 
 [node name="CheckIntegrityButton" type="Button" parent="." unique_id=1824370913]
 layout_mode = 0
@@ -176,8 +222,10 @@ offset_top = 1502.0
 offset_right = 1767.33
 offset_bottom = 1647.0
 theme_override_font_sizes/font_size = 100
-text = "Check Integrity
-"
+text = "Check Integrity"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(732, 145)
+minimum_font_size = 40
 
 [node name="CheckBoxLog" type="CheckBox" parent="CheckIntegrityButton" unique_id=1888994321]
 layout_mode = 0
@@ -201,8 +249,11 @@ offset_left = 1922.0
 offset_top = 1545.0
 offset_right = 2475.0
 offset_bottom = 1636.0
-theme_override_font_sizes/font_size = 42
+theme_override_font_sizes/font_size = 60
 text = "Open language resource Folder"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(622, 91)
+minimum_font_size = 24
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=674870614]
 layout_mode = 0
@@ -216,6 +267,9 @@ theme_override_constants/separation = 50
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
 text = "Open language.db"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(617, 90)
+minimum_font_size = 30
 
 [node name="LanguageSelectButton" type="OptionButton" parent="VBoxContainer" unique_id=1503619054]
 unique_name_in_owner = true
@@ -226,11 +280,16 @@ alignment = 1
 item_count = 1
 popup/item_0/text = "New"
 popup/item_0/id = 0
+script = ExtResource("fit_option")
+minimum_font_size = 30
 
 [node name="AddWordListButton" type="Button" parent="VBoxContainer" unique_id=90454929]
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
 text = "Change word list"
+script = ExtResource("fit_button")
+custom_minimum_size = Vector2(617, 90)
+minimum_font_size = 30
 
 [node name="NewLanguageContainer" type="PanelContainer" parent="." unique_id=957166960]
 unique_name_in_owner = true
@@ -315,6 +374,10 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = SubResource("FontVariation_vmcjv")
 theme_override_font_sizes/font_size = 60
+resize_font_to_fit = true
+minimum_font_size = 30
+maximum_font_size = 60
+custom_minimum_size = Vector2(0, 79)
 
 [connection signal="pressed" from="CenterContainer/TabContainer/Language/GPListButton" to="." method="_on_gp_list_button_pressed"]
 [connection signal="pressed" from="CenterContainer/TabContainer/Language/WordListButton" to="." method="_on_word_list_button_pressed"]
