@@ -34,7 +34,7 @@ Booklets screen's *Apply* does, without opening the Prof Tool: it upgrades the
 pack's `language.db` to the Prof Tool's schema version if it is older, sets the
 share in capitals to N in M, and draws that share of the syllables, words and
 sentences at random, replacing every capital set before. It edits the database
-in place and runs the Godot 4.7 binary named by `$GODOT`.
+in place and runs the Godot 4.8 binary named by `$GODOT`.
 
 The Prof Tool reads and writes the same packs the game plays, so it uses the
 game's own code for that: the pack reader (`Database`), its file naming, the
@@ -85,7 +85,7 @@ git clone git@github.com:Excello-Recherche-Education/Kalulu-ProfTool.git
 cd Kalulu-ProfTool && tools/setup.sh
 ```
 
-Then open `project/project.godot` with **Godot 4.7**.
+Then open `project/project.godot` with **Godot 4.8**.
 
 The [godot-sqlite](https://github.com/2shady4u/godot-sqlite) binaries are not in
 this repository (nor in Kalulu-Frontend): they are about 320 MB. `tools/setup.sh`
