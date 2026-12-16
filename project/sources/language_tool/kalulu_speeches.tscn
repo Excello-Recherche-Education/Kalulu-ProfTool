@@ -39,6 +39,10 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 72
 text = "Kalulu Speeches"
+resize_font_to_fit = true
+minimum_font_size = 36
+maximum_font_size = 72
+custom_minimum_size = Vector2(0, 91)
 
 [node name="BackButton" parent="VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=634216441 instance=ExtResource("1_2m4af")]
 unique_name_in_owner = true

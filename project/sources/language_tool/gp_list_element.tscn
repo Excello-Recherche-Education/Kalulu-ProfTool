@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dbl3r8426473v" path="res://sources/language_tool/plus_button.tscn" id="3_1dwyr"]
 [ext_resource type="Texture2D" uid="uid://c5jiyxrmmjmdb" path="res://sources/language_tool/icons/modify_button.png" id="4_eakjn"]
 [ext_resource type="Texture2D" uid="uid://b8tctfnsj3prx" path="res://sources/language_tool/icons/minus_button.png" id="5_d5iin"]
+[ext_resource type="Script" uid="uid://dtklyhywsl8e7" path="res://sources/ui/fitted_option_button.gd" id="fit_option"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vy06h"]
 bg_color = Color(0.254902, 0.329412, 0.572549, 1)
@@ -58,6 +59,10 @@ theme = ExtResource("1_pvlmp")
 theme_override_font_sizes/font_size = 100
 text = "G"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 40
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="Phoneme" type="Label" parent="TabContainer/NormalContainer" unique_id=1020329159]
 unique_name_in_owner = true
@@ -67,6 +72,10 @@ theme = ExtResource("1_pvlmp")
 theme_override_font_sizes/font_size = 100
 text = "G"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 40
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="Type" type="Label" parent="TabContainer/NormalContainer" unique_id=1211300606]
 unique_name_in_owner = true
@@ -76,6 +85,10 @@ theme = ExtResource("1_pvlmp")
 theme_override_font_sizes/font_size = 100
 text = "C"
 horizontal_alignment = 1
+resize_font_to_fit = true
+minimum_font_size = 40
+maximum_font_size = 100
+custom_minimum_size = Vector2(0, 126)
 
 [node name="EditButton" parent="TabContainer/NormalContainer" unique_id=296519724 instance=ExtResource("3_1dwyr")]
 custom_minimum_size = Vector2(120, 120)
@@ -137,6 +150,8 @@ popup/item_1/text = "Vowel"
 popup/item_1/id = 1
 popup/item_2/text = "Consonant"
 popup/item_2/id = 2
+script = ExtResource("fit_option")
+minimum_font_size = 40
 
 [node name="ValidateButton" parent="TabContainer/EditContainer" unique_id=38065946 instance=ExtResource("3_1dwyr")]
 custom_minimum_size = Vector2(120, 120)
