@@ -17,6 +17,7 @@ its history came with it.
 ```
 Kalulu-ProfTool/
 ├── project/              the Godot project — open project/project.godot
+│   ├── booklets/         the booklet generator, copied from kalulu-booklets/ (res://booklets/)
 │   └── fonts/            submodule: Kalulu-Fonts, every Kalulu font (res://fonts/)
 ├── kalulu-frontend/      submodule: the Kalulu game, pinned to one commit
 ├── kalulu-booklets/      submodule: the reading booklets' generator, pinned to one commit
@@ -24,7 +25,8 @@ Kalulu-ProfTool/
 └── tools/
     ├── setup.sh          one-shot setup for a fresh clone
     ├── sync-shared.sh    copy the shared files from kalulu-frontend/ and kalulu-booklets/
-    └── apply-capitals.sh set a pack's share in capitals and draw them, headless
+    ├── apply-capitals.sh set a pack's share in capitals and draw them, headless
+    └── apply_capitals.gd the Godot script apply-capitals.sh runs
 ```
 
 `tools/apply-capitals.sh <pack folder or language.db> <N> <M>` does what the
@@ -32,8 +34,7 @@ Booklets screen's *Apply* does, without opening the Prof Tool: it upgrades the
 pack's `language.db` to the Prof Tool's schema version if it is older, sets the
 share in capitals to N in M, and draws that share of the syllables, words and
 sentences at random, replacing every capital set before. It edits the database
-in place and finds Godot as `$GODOT`, or through Kalulu-Main's
-`scripts/kalulu-env.sh`.
+in place and runs the Godot 4.7 binary named by `$GODOT`.
 
 The Prof Tool reads and writes the same packs the game plays, so it uses the
 game's own code for that: the pack reader (`Database`), its file naming, the
@@ -111,6 +112,12 @@ a downloaded copy opens on any Mac without a trip to Privacy & Security. Exporti
 the macOS preset therefore needs that certificate and its private key in the
 keychain; without them, export the other two presets, or switch `codesign/codesign`
 to `1` (ad hoc) for a build you only run yourself.
+
+Releases are on this repository's
+[Releases page](https://github.com/Excello-Recherche-Education/Kalulu-ProfTool/releases),
+tagged `prof_tool/<version>`, with one zip per platform:
+`Prof_Tool-Linux-<version>.zip`, `Prof_Tool-Windows-<version>.zip` and
+`Prof_Tool-macOS-<version>.zip`.
 
 ## License
 
